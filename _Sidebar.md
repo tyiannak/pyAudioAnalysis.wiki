@@ -1,4 +1,4 @@
-<br>[1.Home](1.-Home)
+<br>[1.Home](Home)
 <br>[2.General](2.-General)
 <br>[3.Feature Extraction](3.-Feature-Extraction)
 <br>[4.Classification](4.-Classification)
