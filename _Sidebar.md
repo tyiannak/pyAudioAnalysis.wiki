@@ -1,5 +1,3 @@
-pyAudioAnalysis
-
 * [[1.-Home]]
 * [[2.-General]]
 * [[3.-Audio-Feature-Extraction]]
