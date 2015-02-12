@@ -1,7 +1,7 @@
 <br>[1.Home](Home)
 <br>[2.General](2.-General)
 <br>[3.Feature Extraction](3.-Feature-Extraction)
-<br>[4.Classification](4.-Classification)
+<br>[4.Classification and Regression](4.-Classification-and-Regression)
 <br>[5.Segmentation](5.-Segmentation)
 <br>[6.Data-visualization](6.-Data-visualization)
 <br>[7.Audio-Recording-Functionalities](7.-Audio-Recording-Functionalities)
